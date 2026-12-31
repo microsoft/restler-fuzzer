@@ -658,3 +658,11 @@ value_generators = {
     }
 }
 ```
+
+## no_tokens_in_logs
+
+When set to `true`, RESTler does not write authentication tokens to its logs. The token value in logged requests is replaced with `__REDACTED__`, so logs can be shared without exposing credentials. This is off by default; enable it when logs may be shared outside your team.
+
+```json
+"no_tokens_in_logs": true
+```
